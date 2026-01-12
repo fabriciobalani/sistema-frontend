@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Tela de Login</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, inicial-scale=1.0" />
+    <link href="../favicon.ico" type="image/x-icon" rel="icon" />
+    <link href="../style.css" rel="stylesheet" />
+    <link href="login.css" rel="stylesheet" />
+
+</head>
+<body>
+    
+    <div class="container">
+        <div class="box">
+            <form>
+                <h1>Login</h1>
+
+                <img height="120" src="../../logo.png" />
+
+                <br />
+
+                <label for="txtEmail">Digite seu e-mail:</label>
+                <input class="cxTxt" type="email" id="txtEmail" />
+
+                <br />
+
+                <label for="txtSenha">Digite sua senha:</label>
+                <input class="cxTxt" type="password" id="txtSenha" />
+
+                <br />
+
+                <a class="esqueceuSenha" href="recuperar-senha.html">Esqueci minha senha!</a>
+
+                <br />
+
+                <button id="btnEntrar">Entrar</button>
+
+                <br />
+
+                <span id="spnErro" class="erro"></span>
+
+            </form>
+            <p>Não possui conta?<a href="cadastro.html"> Cadastre-se aqui</a></p>
+        </div>
+    </div>
+
+    <script src="login.js"></script>            "
+</body>
+</html>
